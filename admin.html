@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Arsath Chicken Shop</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>🐔 Arsath Chicken Shop - Admin</h1>
+</header>
+
+<section class="dashboard">
+    <h2>Daily Sales Tracker</h2>
+
+    <form id="salesForm">
+        <label>Date</label>
+        <input type="date" id="date" required>
+
+        <label>Customer Name</label>
+        <input type="text" id="customer" required>
+
+        <label>Product</label>
+        <select id="product">
+            <option>Wholesale Chicken</option>
+            <option>Chicken With Skin</option>
+            <option>Boneless Chicken</option>
+        </select>
+
+        <label>Quantity (kg)</label>
+        <input type="number" id="kg" step="0.1" required>
+
+        <button type="submit" class="btn">Save Sale</button>
+    </form>
+
+    <h2>Today's Sales</h2>
+
+    <table id="salesTable" border="1" width="100%">
+        <tr>
+            <th>Date</th>
+            <th>Customer</th>
+            <th>Product</th>
+            <th>Kg</th>
+        </tr>
+    </table>
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
+<button class="btn" onclick="printReport()">🖨 Print Sales Report</button>
